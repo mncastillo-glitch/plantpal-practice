@@ -1,9 +1,14 @@
 console.log("PlantPal is growing!");
 
+//Challenge: Cactus has moisture exactly 30.
+// I decided Cactus does NOT need water because the lab says dry soil is BELOW 30, so 30 is still okay.
 const readings = [
   { name: "Monstera", moisture: 22 },
   { name: "Snake Plant", moisture: 15 },
   { name: "Pothos", moisture: 64 },
+  { name: "Marigold", moisture: 8 },
+  { name: "Cactus", moisture: 30 },
+  { name: "Sunroses lily", moisture: 75 },
 ];
 
 //The AI code  made the p.moisture > 30 which mean it will look for the plant moisture  greater than 30
